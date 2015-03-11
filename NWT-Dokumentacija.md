@@ -56,6 +56,6 @@ Napomena: Dat je grubi okvirni pregled modula sa funkcionalnostima, koje se oče
 * Ispis zakazanih kontrola
 
 ### Tehnološki stek
-![Tehnoloski stek](https://github.com/aomanovic/Tim3-NWT2015/blob/master/Tehnoloski%20stek.jpg)
+![](https://github.com/aomanovic/Tim3-NWT2015/blob/master/Tehnoloski%20stek.png)
 
 
